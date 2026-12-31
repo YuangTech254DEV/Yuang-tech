@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YUANG TECH | Digital Solutions</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+:root {
+  --gold: #d4af37;
+  --dark: #080808;
+}
+
+header {
+  background: #111;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--gold);
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  min-height: 85vh;
+  padding: 110px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(
+    circle, #241d0b, #080808 70%
+  );
+}
+
+.hero h1 {
+  color: var(--gold);
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #ccc;
+  margin: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: black;
+  padding: 13px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 75px 20px;
+  text-align: center;
+}
+
+.section-title {
+  color: var(--gold);
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.about p {
+  max-width: 650px;
+  margin: auto;
+  color: #ccc;
+}
+
+.services {
+  background: #111;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns:
+  repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 950px;
+  margin: auto;
+}
+
+.card {
+  background: #191919;
+  border: 1px solid #806522;
+  border-radius: 12px;
+  padding: 28px 18px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: var(--gold);
+}
+
+.card .symbol {
+  font-size: 35px;
+}
+
+.card h3 {
+  color: var(--gold);
+  margin: 12px 0;
+}
+
+.card p {
+  color: #bbb;
+  font-size: 14px;
+}
+
+.projects {
+  background: #080808;
+}
+
+.contact {
+  background: #111;
+}
+
+.contact p {
+  color: #ccc;
+  margin: 12px;
+}
+
+.contact a {
+  color: var(--gold);
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #999;
+  background: #050505;
+  border-top: 1px solid #806522;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 18px;
+  background: #d4af37;
+  color: black;
+  text-decoration: none;
+  padding: 13px 17px;
+  border-radius: 30px;
+  font-weight: bold;
+  z-index: 20;
+  box-shadow: 0 4px 15px #000;
+}
+
+/* ANIMATION */
+
+.hero h1 {
+  animation: appear 1.5s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width: 480px) {
+  header {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 35px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">YUANG TECH</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>YUANG TECH</h1>
+  <p>Welcome to My Digital World</p>
+  <p>We Build Digital Experiences</p>
+  <a href="#services" class="btn">
+    Explore Services
+  </a>
+</div>
+
+<section class="about" id="about">
+  <h2 class="section-title">About Us</h2>
+
+  <p>
+    Welcome to Yuang Tech. We focus on
+    website development, mobile applications,
+    software solutions and creative animation.
+    Turning ideas into digital experiences.
+  </p>
+</section>
+
+<section class="services" id="services">
+  <h2 class="section-title">Our Services</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="symbol">🌐</div>
+      <h3>Web Development</h3>
+      <p>Modern and responsive websites.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">📱</div>
+      <h3>App Development</h3>
+      <p>Creative mobile application solutions.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">💻</div>
+      <h3>Software Solutions</h3>
+      <p>Innovative digital technology solutions.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🎬</div>
+      <h3>Animation</h3>
+      <p>Original cartoons and animation projects.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <h2 class="section-title">Our Projects</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="symbol">🖥️</div>
+      <h3>My First Website</h3>
+      <p>YUANG TECH official website project.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">📲</div>
+      <h3>Coming Soon</h3>
+      <p>New application projects are coming.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🎨</div>
+      <h3>Creative Studio</h3>
+      <p>Animation and digital creative projects.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Contact Us</h2>
+
+  <p>Have an idea? Let's build something great.</p>
+
+  <p>Email: yuangdelee@email.com</p>
+
+  <a class="btn" href="#home">
+    Back to Home
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 YUANG TECH</p>
+  <p>Digital Innovation | Creative Technology</p>
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/254702764893
+target="_blank">
+WhatsApp
+</a>
+
+</body>
+</html>
+
